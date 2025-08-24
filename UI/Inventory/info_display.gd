@@ -11,7 +11,6 @@ func _ready() -> void:
 func display_item(item : Item):
 	titleLabel.text = item.name
 	var info = item.get_info()
-	hide_info_containers()
 	var i = 0
 	for key in info:
 		var container = infoContainers[i]
@@ -20,7 +19,11 @@ func display_item(item : Item):
 		labels[0].text = key
 		labels[1].text = info[key]
 		i += 1
+	hide_info_containers(i)
 
-func hide_info_containers():
-	for container in infoContainers:
+# Hides all info containers after i
+func hide_info_containers(i : int = 0):
+	while i < infoContainers.size():
+		var container = infoContainers[i]
 		container.visible = false
+		i += 1
