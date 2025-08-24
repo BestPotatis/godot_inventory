@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item" load_steps=3 format=3 uid="uid://bgrx3i57us1u4"]
+
+[ext_resource type="Script" uid="uid://bnorjbu373e16" path="res://Util/Items/item.gd" id="1_ts35q"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_ts35q"]
+size = Vector2(32, 32)
+
+[resource]
+script = ExtResource("1_ts35q")
+name = "Mushroom"
+texture = SubResource("PlaceholderTexture2D_ts35q")
+weight = 0.0
+metadata/_custom_type_script = "uid://bnorjbu373e16"
