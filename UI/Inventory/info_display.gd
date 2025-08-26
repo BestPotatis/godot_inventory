@@ -1,7 +1,8 @@
 extends Control
 
 class_name InfoDisplay
-@export var titleLabel : RichTextLabel
+@export var itemTitle : RichTextLabel
+@export var itemTexture : TextureRect
 var infoContainers : Array[Node]
 
 func _ready() -> void:
@@ -9,7 +10,8 @@ func _ready() -> void:
 	hide_info_containers()
 
 func display_item(item : Item):
-	titleLabel.text = item.name
+	itemTitle.text = item.name
+	itemTexture.texture = item.texture
 	var info = item.get_info()
 	var i = 0
 	for key in info:
