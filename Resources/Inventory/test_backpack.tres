@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Inventory" load_steps=5 format=3 uid="uid://dy6oufiu6r12s"]
+
+[ext_resource type="Script" uid="uid://cep2tvjfk5ody" path="res://Util/Inventory/inventory.gd" id="1_gf5pi"]
+[ext_resource type="Script" uid="uid://bnorjbu373e16" path="res://Util/Items/item.gd" id="1_x42cf"]
+[ext_resource type="Resource" uid="uid://bgrx3i57us1u4" path="res://Resources/Items/mushroom.tres" id="2_0cdkl"]
+[ext_resource type="Resource" uid="uid://buxjee5ilxsh5" path="res://Resources/Items/sword.tres" id="3_yxoqd"]
+
+[resource]
+script = ExtResource("1_gf5pi")
+capacity = 20.0
+items = Array[ExtResource("1_x42cf")]([ExtResource("2_0cdkl"), ExtResource("3_yxoqd"), ExtResource("2_0cdkl")])
+name = "TestBackpack"
+metadata/_custom_type_script = "uid://cep2tvjfk5ody"
