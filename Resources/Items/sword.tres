@@ -1,15 +1,17 @@
-[gd_resource type="Resource" script_class="Weapon" load_steps=3 format=3 uid="uid://buxjee5ilxsh5"]
+[gd_resource type="Resource" script_class="Weapon" load_steps=4 format=3 uid="uid://buxjee5ilxsh5"]
 
 [ext_resource type="Script" uid="uid://bsauik02vijka" path="res://Util/Items/weapon.gd" id="1_kodv8"]
+[ext_resource type="Texture2D" uid="uid://du8juf8abflxf" path="res://Art/Items.png" id="2_plvey"]
 
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_kodv8"]
-size = Vector2(32, 32)
+[sub_resource type="AtlasTexture" id="AtlasTexture_2y8mt"]
+atlas = ExtResource("2_plvey")
+region = Rect2(0, 0, 16, 16)
 
 [resource]
 script = ExtResource("1_kodv8")
 damage = 10.0
 durability = 30.0
 name = "Sword"
-texture = SubResource("PlaceholderTexture2D_kodv8")
+texture = SubResource("AtlasTexture_2y8mt")
 weight = 0.0
 metadata/_custom_type_script = "uid://bsauik02vijka"

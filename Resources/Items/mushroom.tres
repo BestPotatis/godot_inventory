@@ -1,13 +1,15 @@
-[gd_resource type="Resource" script_class="Item" load_steps=3 format=3 uid="uid://bgrx3i57us1u4"]
+[gd_resource type="Resource" script_class="Item" load_steps=4 format=3 uid="uid://bgrx3i57us1u4"]
 
 [ext_resource type="Script" uid="uid://bnorjbu373e16" path="res://Util/Items/item.gd" id="1_ts35q"]
+[ext_resource type="Texture2D" uid="uid://du8juf8abflxf" path="res://Art/Items.png" id="2_j27n8"]
 
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_ts35q"]
-size = Vector2(32, 32)
+[sub_resource type="AtlasTexture" id="AtlasTexture_j27n8"]
+atlas = ExtResource("2_j27n8")
+region = Rect2(16, 0, 16, 16)
 
 [resource]
 script = ExtResource("1_ts35q")
 name = "Mushroom"
-texture = SubResource("PlaceholderTexture2D_ts35q")
+texture = SubResource("AtlasTexture_j27n8")
 weight = 0.0
 metadata/_custom_type_script = "uid://bnorjbu373e16"
