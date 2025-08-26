@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dypyvhifx0g3i"]
+
+[node name="Inventory" type="VBoxContainer"]
+theme_override_constants/separation = 10
+
+[node name="InventoryLabels" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 220
+
+[node name="InventoryName" type="RichTextLabel" parent="InventoryLabels"]
+layout_mode = 2
+text = "Backpack"
+fit_content = true
+autowrap_mode = 0
+
+[node name="Weight" type="RichTextLabel" parent="InventoryLabels"]
+layout_mode = 2
+text = "Weight"
+fit_content = true
+autowrap_mode = 0
+
+[node name="InventorySlots" type="GridContainer" parent="."]
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 5
+columns = 6

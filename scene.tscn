@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://dpevgukidsdlg"]
+[gd_scene load_steps=5 format=3 uid="uid://dpevgukidsdlg"]
 
 [ext_resource type="Script" uid="uid://bp3x3p2wkxnk3" path="res://UI/Inventory/inventory_manager.gd" id="1_ulcgi"]
 [ext_resource type="Resource" uid="uid://dy6oufiu6r12s" path="res://Resources/Inventory/test_backpack.tres" id="2_3253y"]
 [ext_resource type="Script" uid="uid://m3crjudbs1xi" path="res://UI/Inventory/info_display.gd" id="2_nxogm"]
+[ext_resource type="PackedScene" uid="uid://dypyvhifx0g3i" path="res://UI/Inventory/Inventory.tscn" id="3_u3cyc"]
 
 [node name="Scene" type="Node"]
 
@@ -13,8 +14,9 @@ offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_ulcgi")
 initial_inventory = ExtResource("2_3253y")
-inventory_container = NodePath("Panel/Inventories/VBoxContainer/BackpackInventory/InventorySlots")
+inventory_container = NodePath("Panel/MarginContainer/Inventories")
 info_container = NodePath("Panel/Info")
+inventory_scene = ExtResource("3_u3cyc")
 
 [node name="Panel" type="Panel" parent="Control"]
 layout_mode = 0
@@ -106,7 +108,7 @@ text = "Value"
 fit_content = true
 autowrap_mode = 0
 
-[node name="Inventories" type="MarginContainer" parent="Control/Panel"]
+[node name="MarginContainer" type="MarginContainer" parent="Control/Panel"]
 layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
@@ -120,31 +122,5 @@ theme_override_constants/margin_top = 10
 theme_override_constants/margin_right = 10
 theme_override_constants/margin_bottom = 10
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Control/Panel/Inventories"]
+[node name="Inventories" type="VBoxContainer" parent="Control/Panel/MarginContainer"]
 layout_mode = 2
-
-[node name="BackpackInventory" type="VBoxContainer" parent="Control/Panel/Inventories/VBoxContainer"]
-layout_mode = 2
-theme_override_constants/separation = 10
-
-[node name="InventoryLabels" type="HBoxContainer" parent="Control/Panel/Inventories/VBoxContainer/BackpackInventory"]
-layout_mode = 2
-theme_override_constants/separation = 220
-
-[node name="InventoryName" type="RichTextLabel" parent="Control/Panel/Inventories/VBoxContainer/BackpackInventory/InventoryLabels"]
-layout_mode = 2
-text = "Backpack"
-fit_content = true
-autowrap_mode = 0
-
-[node name="Weight" type="RichTextLabel" parent="Control/Panel/Inventories/VBoxContainer/BackpackInventory/InventoryLabels"]
-layout_mode = 2
-text = "Weight"
-fit_content = true
-autowrap_mode = 0
-
-[node name="InventorySlots" type="GridContainer" parent="Control/Panel/Inventories/VBoxContainer/BackpackInventory"]
-layout_mode = 2
-theme_override_constants/h_separation = 10
-theme_override_constants/v_separation = 5
-columns = 6
