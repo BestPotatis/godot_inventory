@@ -7,9 +7,10 @@ var infoContainers : Array[Node]
 
 func _ready() -> void:
 	infoContainers = find_children("", "HBoxContainer")
-	hide_info_containers()
+	visible = false
 
 func display_item(item : Item):
+	visible = true
 	itemTitle.text = item.name
 	itemTexture.texture = item.texture
 	var info = item.get_info()
@@ -21,11 +22,10 @@ func display_item(item : Item):
 		labels[0].text = key
 		labels[1].text = info[key]
 		i += 1
-	hide_info_containers(i)
 
-# Hides all info containers after i
-func hide_info_containers(i : int = 0):
+	# Hides the unused info containers
 	while i < infoContainers.size():
 		var container = infoContainers[i]
 		container.visible = false
 		i += 1
+
